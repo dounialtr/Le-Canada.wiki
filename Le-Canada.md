@@ -6,6 +6,8 @@ Le Canada est un pays situé en Amérique du Nord. À l'ouest, nous trouvons l'o
 
 &nbsp;
 
+-----------------------
+
 ## L'arrivée des premiers occupants
 Les premières migrations au sein de ce territoire datent d'environ 15 OOO ans lors de la dernière glaciation. Celle-ci a abaissé le niveau des océans et crée une sorte de pont terrestre reliant l'Eurasie à l'Amérique. Les hommes s'y sont donc installés. 
 
@@ -13,6 +15,8 @@ Les premières migrations au sein de ce territoire datent d'environ 15 OOO ans l
 Les premières explorations européennes débutent à la fin du XVIème siècle, notamment avec les diverses expéditions du français Jacques Cartier dans le Golfe de Saint-Laurent. Plusieurs colonies britanniques, françaises, espagnoles et russes cherchent à s'installer sur le territoire. Suite à de divers conflits tels que la guerre de Succession d'Espagne (1701-1714), la guerre de la Conquête (1754-1760) et la guerre d'indépendance des États-Unis (1775-1783), la Grande-Bretagne gagne et perd des territoires au XVIIIème siècle, ce qui correspond au territoire canadien d'aujourd'hui. 
 
 ![Affiche de propagande](https://s.france24.com/media/display/7ceb9bc0-136a-11e9-b625-005056bff430/w:980/p:16x9/enrolement_volontaire_main2.webp)
+
+-----------------------
 
 ## Le Canada face aux turbulences du XXème siècle 
 
