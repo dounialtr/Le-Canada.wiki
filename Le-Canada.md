@@ -23,6 +23,6 @@ Les premières explorations européennes débutent à la fin du XVIème siècle,
 L'histoire contemporaine du territoire canadien est marquée par une forte expansion territoriale, la ruée vers l'or et la participation à la Première Guerre mondiale. Le pays fut impacté par la Grande Dépression en 1929 mais son économie repart grâce à sa participation à la Seconde Guerre mondiale. Il en ressort comme puissance moyenne et fut l'un des vainqueurs en tant que membre des pays alliés.  
 
 [Venez découvrir le Canada sous ses aspects culturels!](URL)
-[Petit zoom sur le Québec](URL)
+* [Petit zoom sur le Québec](URL)
 
 
